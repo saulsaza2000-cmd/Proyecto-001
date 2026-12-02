@@ -1,0 +1,10 @@
+# MathTutor AI
+
+Asistente inteligente para el reforzamiento matemático
+y el desarrollo del aprendizaje autónomo.
+
+## Avance 1
+
+Chatbot basado en reglas utilizando Python y NLTK,
+con memoria conversacional, orientación paso a paso
+y un sistema de pistas progresivas.
