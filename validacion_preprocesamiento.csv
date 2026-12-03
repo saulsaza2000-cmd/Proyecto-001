@@ -1,0 +1,9 @@
+Esperado,Preprocesamiento,Identificado,Confianza (%),Correcto
+suma,Original,division,79.43,False
+suma,Procesada,suma,99.95,True
+resta,Original,division,95.4,False
+resta,Procesada,resta,67.78,True
+multiplicacion,Original,multiplicacion,75.35,True
+multiplicacion,Procesada,multiplicacion,96.42,True
+division,Original,division,99.83,True
+division,Procesada,division,100.0,True

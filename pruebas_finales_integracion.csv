@@ -1,0 +1,29 @@
+Prueba,Correcto,Detalle
+Disponibilidad de la API,True,HTTP 200
+Hola,True,"Hola, soy MathTutor AI. Puedo explicarte matematicas, darte pistas y ayudarte a practicar."
+Necesito entender la division,True,"La division permite repartir una cantidad en partes iguales.
+Ejemplo: 20 / 4 = 5"
+Quiero practicar,True,"Resuelve: 84 / 7
+Intenta resolverlo por tu cuenta. Puedes solicitar una pista."
+Dame una pista,True,Pista: Busca un numero que multiplicado por 7 sea igual a 84.
+Guiame paso a paso,True,"Resuelve: 84 / 7
+Vamos a resolverlo juntos.
+Paso 1: Identifica el dividendo y el divisor.
+Escribe 'siguiente paso' para continuar."
+Siguiente paso,True,"Paso 2: Busca cuantos grupos de 7 caben en 84.
+Escribe 'siguiente paso' cuando estes listo."
+Memoria conversacional,True,"{'ejercicio_activo': True, 'paso_actual': 1, 'pistas_solicitadas': 0, 'tema_actual': 'division'}"
+Reconocimiento visual: suma,True,Identificado: suma | 114.01 ms
+Continuidad multimodal: suma,True,"Resuelve: 27 + 18
+Intenta resolverlo por tu cuenta. Puedes solicitar una pista."
+Reconocimiento visual: resta,False,Identificado: resta | 112.91 ms
+Continuidad multimodal: resta,False,No evaluada por clasificacion incorrecta
+Reconocimiento visual: multiplicacion,True,Identificado: multiplicacion | 119.84 ms
+Continuidad multimodal: multiplicacion,True,"Resuelve: 12 x 8
+Intenta resolverlo por tu cuenta. Puedes solicitar una pista."
+Reconocimiento visual: division,True,Identificado: division | 113.82 ms
+Continuidad multimodal: division,True,"Resuelve: 84 / 7
+Intenta resolverlo por tu cuenta. Puedes solicitar una pista."
+Deteccion de mensaje vacio,True,HTTP 400
+Deteccion de imagen faltante,True,HTTP 400
+Independencia de sesiones,True,"{'ejercicio_activo': False, 'paso_actual': 0, 'pistas_solicitadas': 0, 'tema_actual': None}"

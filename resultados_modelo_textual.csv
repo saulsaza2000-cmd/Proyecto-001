@@ -1,0 +1,22 @@
+texto_procesado,intencion_real,intencion_predicha
+que tal,saludo,explicacion
+recomiendam pelicul,desconocida,desconocida
+cual proced,orientacion,orientacion
+vem,despedida,despedida
+que sig,pista,explicacion
+dam activ,practica,pista
+guiam ejercici,orientacion,practica
+quier resolv problem nuev,practica,orientacion
+estanc,pista,desconocida
+dam ejercici factoriz,practica,practica
+quier aprend cocin,desconocida,practica
+que buen dia,despedida,saludo
+buen dias,saludo,saludo
+ayudam resolv division,orientacion,orientacion
+que cons rest,explicacion,explicacion
+graci vem,despedida,despedida
+que potenci,explicacion,explicacion
+qui gan part,desconocida,desconocida
+defin multipl,explicacion,desconocida
+que oper deberi intent,pista,explicacion
+buen,saludo,saludo

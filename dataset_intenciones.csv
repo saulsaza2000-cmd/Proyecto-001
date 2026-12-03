@@ -1,0 +1,106 @@
+texto,intencion,tokens,texto_procesado
+Hola,saludo,['hola'],hol
+Buenos dias,saludo,"['buenos', 'dias']",buen dias
+Buenas tardes,saludo,"['buenas', 'tardes']",buen tard
+Buenas noches,saludo,"['buenas', 'noches']",buen noch
+Que tal,saludo,"['que', 'tal']",que tal
+Hola como estas,saludo,"['hola', 'como', 'estas']",hol com
+Buen dia,saludo,"['buen', 'dia']",buen dia
+Saludos,saludo,['saludos'],salud
+Hey,saludo,['hey'],hey
+Hola asistente,saludo,"['hola', 'asistente']",hol asistent
+Que gusto saludarte,saludo,"['que', 'gusto', 'saludarte']",que gust saludart
+Hola profesor,saludo,"['hola', 'profesor']",hol profesor
+Buenas,saludo,['buenas'],buen
+Hola tutor,saludo,"['hola', 'tutor']",hol tutor
+Que onda,saludo,"['que', 'onda']",que onda
+Que es la suma,explicacion,"['que', 'es', 'la', 'suma']",que sum
+Explicame la factorizacion,explicacion,"['explicame', 'la', 'factorizacion']",explicam factoriz
+Que significa multiplicar,explicacion,"['que', 'significa', 'multiplicar']",que signif multiplic
+No entiendo los polinomios,explicacion,"['no', 'entiendo', 'los', 'polinomios']",no entiend polinomi
+Como funciona la division,explicacion,"['como', 'funciona', 'la', 'division']",com funcion division
+Que son las potencias,explicacion,"['que', 'son', 'las', 'potencias']",que potenci
+Explicame las ecuaciones,explicacion,"['explicame', 'las', 'ecuaciones']",explicam ecuacion
+Que significa una raiz cuadrada,explicacion,"['que', 'significa', 'una', 'raiz', 'cuadrada']",que signif raiz cuadr
+Quiero entender las matematicas,explicacion,"['quiero', 'entender', 'las', 'matematicas']",quier entend matemat
+En que consiste la resta,explicacion,"['en', 'que', 'consiste', 'la', 'resta']",que cons rest
+Cual es la ley de los signos,explicacion,"['cual', 'es', 'la', 'ley', 'de', 'los', 'signos']",cual ley sign
+Define la multiplicacion,explicacion,"['define', 'la', 'multiplicacion']",defin multipl
+Que son los terminos semejantes,explicacion,"['que', 'son', 'los', 'terminos', 'semejantes']",que termin semej
+En que consiste la factorizacion,explicacion,"['en', 'que', 'consiste', 'la', 'factorizacion']",que cons factoriz
+Necesito comprender este concepto,explicacion,"['necesito', 'comprender', 'este', 'concepto']",necesit comprend concept
+Guiame paso a paso,orientacion,"['guiame', 'paso', 'a', 'paso']",guiam pas pas
+Como se resuelve una ecuacion,orientacion,"['como', 'se', 'resuelve', 'una', 'ecuacion']",com resuelv ecuacion
+Como empiezo este procedimiento,orientacion,"['como', 'empiezo', 'este', 'procedimiento']",com empiez proced
+Enseñame los pasos,orientacion,"['ensename', 'los', 'pasos']",ensenam pas
+Ayudame a resolver una division,orientacion,"['ayudame', 'a', 'resolver', 'una', 'division']",ayudam resolv division
+Quiero resolverlo contigo,orientacion,"['quiero', 'resolverlo', 'contigo']",quier resolv contig
+Cual es el procedimiento,orientacion,"['cual', 'es', 'el', 'procedimiento']",cual proced
+Como debo comenzar,orientacion,"['como', 'debo', 'comenzar']",com deb comenz
+Guiame durante el ejercicio,orientacion,"['guiame', 'durante', 'el', 'ejercicio']",guiam ejercici
+Enseñame como factorizar,orientacion,"['ensename', 'como', 'factorizar']",ensenam com factoriz
+Ayudame con el procedimiento,orientacion,"['ayudame', 'con', 'el', 'procedimiento']",ayudam proced
+Quiero hacerlo paso por paso,orientacion,"['quiero', 'hacerlo', 'paso', 'por', 'paso']",quier hac pas pas
+Por donde debo empezar,orientacion,"['por', 'donde', 'debo', 'empezar']",dond deb empez
+Acompañame en la resolucion,orientacion,"['acompaname', 'en', 'la', 'resolucion']",acompanam resolucion
+Indicame los pasos necesarios,orientacion,"['indicame', 'los', 'pasos', 'necesarios']",indicam pas necesari
+Dame una pista,pista,"['dame', 'una', 'pista']",dam pist
+Estoy estancado,pista,"['estoy', 'estancado']",estanc
+No se como continuar,pista,"['no', 'se', 'como', 'continuar']",no com continu
+Que sigue,pista,"['que', 'sigue']",que sig
+Dame un tip,pista,"['dame', 'un', 'tip']",dam tip
+Necesito una sugerencia,pista,"['necesito', 'una', 'sugerencia']",necesit sugerent
+Estoy atorado,pista,"['estoy', 'atorado']",ator
+Dame una pequeña ayuda,pista,"['dame', 'una', 'pequena', 'ayuda']",dam pequen ayud
+No puedo avanzar,pista,"['no', 'puedo', 'avanzar']",no pued avanz
+Dame una orientacion breve,pista,"['dame', 'una', 'orientacion', 'breve']",dam orient brev
+Necesito una pista adicional,pista,"['necesito', 'una', 'pista', 'adicional']",necesit pist adicional
+Que operacion deberia intentar,pista,"['que', 'operacion', 'deberia', 'intentar']",que oper deberi intent
+Dame una idea,pista,"['dame', 'una', 'idea']",dam ide
+Ayudame a encontrar el siguiente paso,pista,"['ayudame', 'a', 'encontrar', 'el', 'siguiente', 'paso']",ayudam encontr siguient pas
+Necesito un indicio,pista,"['necesito', 'un', 'indicio']",necesit indici
+Quiero practicar,practica,"['quiero', 'practicar']",quier practic
+Dame un ejercicio,practica,"['dame', 'un', 'ejercicio']",dam ejercici
+Ponme un problema,practica,"['ponme', 'un', 'problema']",ponm problem
+Quiero otro ejercicio,practica,"['quiero', 'otro', 'ejercicio']",quier ejercici
+Necesito practicar divisiones,practica,"['necesito', 'practicar', 'divisiones']",necesit practic division
+Dame ejercicios de factorizacion,practica,"['dame', 'ejercicios', 'de', 'factorizacion']",dam ejercici factoriz
+Quiero reforzar las potencias,practica,"['quiero', 'reforzar', 'las', 'potencias']",quier reforz potenci
+Ponme a prueba,practica,"['ponme', 'a', 'prueba']",ponm prueb
+Quiero ejercitar mis conocimientos,practica,"['quiero', 'ejercitar', 'mis', 'conocimientos']",quier ejercit conoc
+Dame una actividad,practica,"['dame', 'una', 'actividad']",dam activ
+Necesito practicar ecuaciones,practica,"['necesito', 'practicar', 'ecuaciones']",necesit practic ecuacion
+Proponme un ejercicio,practica,"['proponme', 'un', 'ejercicio']",proponm ejercici
+Quiero mejorar mis habilidades,practica,"['quiero', 'mejorar', 'mis', 'habilidades']",quier mejor habil
+Dame un reto matematico,practica,"['dame', 'un', 'reto', 'matematico']",dam ret matemat
+Quiero resolver un problema nuevo,practica,"['quiero', 'resolver', 'un', 'problema', 'nuevo']",quier resolv problem nuev
+Adios,despedida,['adios'],adi
+Hasta luego,despedida,"['hasta', 'luego']",hast lueg
+Nos vemos,despedida,"['nos', 'vemos']",vem
+Hasta pronto,despedida,"['hasta', 'pronto']",hast pront
+Me despido,despedida,"['me', 'despido']",desp
+Bye,despedida,['bye'],bye
+Hasta mañana,despedida,"['hasta', 'manana']",hast manan
+Gracias nos vemos,despedida,"['gracias', 'nos', 'vemos']",graci vem
+Me tengo que ir,despedida,"['me', 'tengo', 'que', 'ir']",que ir
+Terminamos por hoy,despedida,"['terminamos', 'por', 'hoy']",termin hoy
+Fue un gusto,despedida,"['fue', 'un', 'gusto']",gust
+Hasta la proxima,despedida,"['hasta', 'la', 'proxima']",hast proxim
+Nos vemos despues,despedida,"['nos', 'vemos', 'despues']",vem despu
+Me retiro,despedida,"['me', 'retiro']",retir
+Que tengas buen dia,despedida,"['que', 'tengas', 'buen', 'dia']",que buen dia
+Quien invento el automovil,desconocida,"['quien', 'invento', 'el', 'automovil']",qui invent automovil
+Como esta el clima,desconocida,"['como', 'esta', 'el', 'clima']",com clim
+Cual es la capital de Francia,desconocida,"['cual', 'es', 'la', 'capital', 'de', 'francia']",cual capital franci
+Recomiendame una pelicula,desconocida,"['recomiendame', 'una', 'pelicula']",recomiendam pelicul
+Quiero escuchar musica,desconocida,"['quiero', 'escuchar', 'musica']",quier escuch music
+Como preparo una pizza,desconocida,"['como', 'preparo', 'una', 'pizza']",com prepar pizz
+Quien gano el partido,desconocida,"['quien', 'gano', 'el', 'partido']",qui gan part
+Hablame de los dinosaurios,desconocida,"['hablame', 'de', 'los', 'dinosaurios']",hablam dinosauri
+Cuanto cuesta un celular,desconocida,"['cuanto', 'cuesta', 'un', 'celular']",cuant cuest celul
+Donde puedo comprar zapatos,desconocida,"['donde', 'puedo', 'comprar', 'zapatos']",dond pued compr zapat
+Cuentame una historia,desconocida,"['cuentame', 'una', 'historia']",cuentam histori
+Como arreglo mi computadora,desconocida,"['como', 'arreglo', 'mi', 'computadora']",com arregl comput
+Quiero aprender a cocinar,desconocida,"['quiero', 'aprender', 'a', 'cocinar']",quier aprend cocin
+Que animales viven en el oceano,desconocida,"['que', 'animales', 'viven', 'en', 'el', 'oceano']",que animal viv ocean
+Recomiendame un videojuego,desconocida,"['recomiendame', 'un', 'videojuego']",recomiendam videojueg
